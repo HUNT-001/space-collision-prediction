@@ -1,0 +1,17 @@
+# dataset (download via download_kelvins.sh — do not commit, it's large & externally hosted)
+kelvins_dataset.zip
+kelvins_data/
+data/
+*.csv
+!events_sample.json
+
+# generated full output (regenerate with score_events.py)
+events.json
+executed*.ipynb
+
+# python / jupyter
+venv/
+zup-venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
